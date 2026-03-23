@@ -1,0 +1,37 @@
+Client.predict() Usage Info
+---------------------------
+Named API endpoints: 4
+
+ - predict(api_name="/noop") -> 
+    Parameters:
+     - None
+    Returns:
+     - None
+
+ - predict(api_name="/noop_1") -> 
+    Parameters:
+     - None
+    Returns:
+     - None
+
+ - predict(model_name, text, image_b64, max_new_tokens_v, temperature_v, top_p_v, top_k_v, repetition_penalty_v, gpu_timeout_v, api_name="/run_ocr") -> value_10
+    Parameters:
+     - [Textbox] model_name: str (not required, defaults to:   Nanonets-OCR2-3B)  
+     - [Textbox] text: str (not required, defaults to:   )  
+     - [Textbox] image_b64: str (not required, defaults to:   )  
+     - [Slider] max_new_tokens_v: float (not required, defaults to:   2048)  
+     - [Slider] temperature_v: float (not required, defaults to:   0.7)  
+     - [Slider] top_p_v: float (not required, defaults to:   0.9)  
+     - [Slider] top_k_v: float (not required, defaults to:   50)  
+     - [Slider] repetition_penalty_v: float (not required, defaults to:   1.1)  
+     - [Number] gpu_timeout_v: float (not required, defaults to:   60)  
+    Returns:
+     - [Textbox] value_10: str 
+
+ - predict(idx_str, api_name="/load_example_data") -> value_12
+    Parameters:
+     - [Textbox] idx_str: str (not required, defaults to:   )  
+    Returns:
+     - [Textbox] value_12: str 
+
+Unnamed API endpoints: 0

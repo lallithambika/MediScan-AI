@@ -1,0 +1,60 @@
+{
+  "app": {
+    "title": "MediScan AI",
+    "subtitle": "Smart Health Assistant",
+    "stayOnTrack": "Stay on track with your medications 💊"
+  },
+  "nav": {
+    "upload": "Upload",
+    "results": "Results",
+    "schedule": "Schedule",
+    "history": "History",
+    "timeline": "Timeline",
+    "allergies": "Allergies",
+    "settings": "Settings"
+  },
+  "auth": {
+    "signOut": "Sign Out",
+    "logout": "Logout",
+    "checkingAuth": "Checking authentication...",
+    "user": "User"
+  },
+  "common": {
+    "dismiss": "Dismiss"
+  },
+  "help": {
+    "notSupported": "Speech synthesis is not supported by this browser",
+    "speaking": "Speaking",
+    "explainModule": "Explain this module with audio",
+    "help": "Help",
+    "voiceHelpButton": "Voice Help",
+    "dashboard": "Dashboard: overview of your medication adherence, upcoming doses, and health insights",
+    "mediscan": "MediScan: upload and analyze prescriptions and lab reports",
+    "allergies": "Allergies: manage your allergy profiles and get drug interaction warnings",
+    "settings": "Settings: configure app preferences, language, and voice options",
+    "schedule": "Schedule: view and track your daily medication schedule",
+    "history": "History: review past prescriptions and adherence data",
+    "labReports": "Lab Reports: upload and analyze laboratory test results",
+    "default": "Welcome to MediScan AI. Navigate between modules to manage your medication schedule."
+  },
+  "settings": {
+    "account": "Account",
+    "medicalAllergies": "Medical Allergies",
+    "allergiesDescription": "Tell us about any allergies so we can warn you about conflicting medicines",
+    "allergyPlaceholder": "e.g., Penicillin, Aspirin",
+    "noAllergies": "No allergies added yet",
+    "uiLanguage": "UI Language",
+    "helpLanguage": "Help Language",
+    "ttsLanguage": "TTS Language Dialect",
+    "englishUS": "English (US)",
+    "hindiIN": "हिन्दी (IN)",
+    "tamilIN": "தமிழ் (IN)",
+    "privacyNotice": "Your data is encrypted and complies with HIPAA regulations.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
+  },
+  "languages": {
+    "english": "English",
+    "hindi": "हिन्दी",
+    "tamil": "தமிழ்"
+  }}

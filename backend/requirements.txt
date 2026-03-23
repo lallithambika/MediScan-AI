@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+google-cloud-vision
+python-multipart
+pypdf
+gradio-client
+python-dotenv
+httpx
+pillow
+easyocr
